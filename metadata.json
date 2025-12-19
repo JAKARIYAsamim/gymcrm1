@@ -1,0 +1,5 @@
+{
+  "name": "Zenith GymOS",
+  "description": "A futuristic, aesthetic client management system for gyms. Features include member management, package creation, AI-powered workout plans, and digital receipt generation.",
+  "requestFramePermissions": []
+}
